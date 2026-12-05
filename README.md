@@ -99,8 +99,24 @@ uvicorn src.api:app --reload
 
 ## Sources & References / Sources et références
 
-* **Intercontinental Dictionary Series (IDS):** [Key, Mary Ritchie & Comrie, Bernard (eds.) 2023. The Intercontinental Dictionary Series. Leipzig: Max Planck Institute for Evolutionary Anthropology.](https://github.com/intercontinental-dictionary-series/ids)
+* **Intercontinental Dictionary Series (IDS):** 
+```
+Key, Mary Ritchie & Comrie, Bernard (eds.) 2023. The Intercontinental Dictionary Series. Leipzig: Max Planck Institute for Evolutionary Anthropology.
+```
+[IDS](https://github.com/intercontinental-dictionary-series/ids)
 * **Writing Systems & Alphabets:** ACL Anthology LREC 2022 (`2022.lrec-1.538`) [API](https://aclanthology.org/faq/api/)
 * **Official Languages by Country:** `country_language` (`r2country`) [r packg]( https://r-packages.io/datasets/country_language ) & [Wikipedia — List of official languages by country and territory](https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory)
 * **CEFR Levels (`cefrpy`):** [pypi.org/project/cefrpy](https://pypi.org/project/cefrpy/)
 * **Duolingo Half-Life Regression:** [github.com/duolingo/halflife-regression](https://github.com/duolingo/halflife-regression) 
+```
+@inproceedings{settles.acl16,
+    Author = {B. Settles and B. Meeder},
+    Booktitle = {Proceedings of the Association for Computational Linguistics (ACL)},
+    Pages = {1848--1858},
+    Publisher = {ACL},
+    Title = {A Trainable Spaced Repetition Model for Language Learning},
+    Year = {2016}
+    DOI = {10.18653/v1/P16-1174},
+    URL = {http://www.aclweb.org/anthology/P16-1174}
+}
+```
